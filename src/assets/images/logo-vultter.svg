@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="vultterGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- V Shape -->
+  <path d="M40 40 L100 140 L160 40" stroke="url(#vultterGradient)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Download Arrow -->
+  <path d="M100 80 L100 160 M85 145 L100 160 L115 145" stroke="url(#vultterGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Circle Background -->
+  <circle cx="100" cy="100" r="90" stroke="url(#vultterGradient)" stroke-width="4" fill="none" opacity="0.3"/>
+</svg>
